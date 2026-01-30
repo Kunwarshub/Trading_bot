@@ -1,0 +1,7 @@
+2026-01-30T17:31:01.670109+0530 | INFO | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-01-30T17:34:34.255469+0530 | INFO | Time synced. Offset = -1878 ms
+2026-01-30T17:34:34.255963+0530 | INFO | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-01-30T17:38:41.204843+0530 | INFO | Time synced. Offset = -1946 ms
+2026-01-30T17:38:41.205370+0530 | INFO | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.02}
+2026-01-30T17:45:09.726455+0530 | INFO | Time synced. Offset = -1976 ms
+2026-01-30T17:45:09.727002+0530 | INFO | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.03, 'price': 5000.0, 'timeInForce': 'GTC'}

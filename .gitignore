@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore runtime logs
+logs/*.log
+
+# But allow example log
+!logs/sample_run.log
+
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
